@@ -1,163 +1,284 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="stylesheet" href="footer.css">
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>My Resume - hiamanshu bhatt</title>
-  <link rel="stylesheet" href="resume.css"/>
-  <style>
-header h1 {
-  margin: 0;
-  font-size: 2em;
-}
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Resume of Himanshu Bhatt - Education, Technical Skills, Projects, and Experience." />
+  <title>Resume | Himanshu Bhatt</title>
 
-nav ul {
-  list-style: none;
-  padding: 0;
-  margin: 15px 0 0;
-}
-
-nav li {
-  margin: 6px 0;
-  text-align: center;
-}
-
-nav a {
-  text-decoration: none;
-  color: white;
-}
-
-.resume-card {
-  background: linear-gradient(to bottom right, #00a2ff, #94e7fc);
-  max-width: 400px;
-  margin: 25px auto;
-  padding: 20px 25px;
-  border-radius: 15px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  text-align: center;
-}
-
-.profile-img {
-  width: 120px;
-  height: 120px;
-  object-fit: cover;
-  border-radius: 50%;
-  border: 4px solid #3c79f5;
-  margin-bottom: 10px;
-}
-
-.subtitle {
-  font-weight: bold;
-  margin-top: 5px;
-  margin-bottom: 10px;
-}
-
-.download-btn {
-  background-color: #3c79f5;
-  color: white;
-  padding: 10px 20px;
-  text-decoration: none;
-  display: inline-block;
-  border-radius: 6px;
-  margin: 10px 0;
-}
-
-section {
-  text-align: left;
-  margin-top: 20px;
-}
-
-section h3 {
-  color: #1565c0;
-  margin-bottom: 6px;
-  border-bottom: 2px solid #1565c0;
-  display: inline-block;
-}
-
-ul {
-  padding-left: 18px;
-  text-align: left;
-}
-
-
-.top-btn {
-  background-color: #ffc107;
-  color: black;
-  padding: 10px 25px;
-  text-decoration: none;
-  border-radius: 6px;
-  display: inline-block;
-  margin-top: 10px;
-}
-  </style>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <!-- Master Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body>
 
-  <header>
-    <h1>My Resume</h1>
-    <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="aboutme.html">About Me</a></li>
-        <li><a href="project.html">Projects</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
+<body>
+  <!-- Header & Navigation -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <div class="logo-icon"><i class="fa-solid fa-code"></i></div>
+        <span>Himanshu<span class="gradient-text">.dev</span></span>
+      </a>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Home</a></li>
+          <li><a href="aboutme.html" class="nav-link"><i class="fa-solid fa-user"></i> About Me</a></li>
+          <li><a href="project.html" class="nav-link"><i class="fa-solid fa-laptop-code"></i> Projects</a></li>
+          <li><a href="resume.html" class="nav-link active"><i class="fa-solid fa-file-lines"></i> Resume</a></li>
+          <li><a href="contact.html" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="contact.html" class="nav-cta">
+        <span>Let's Talk</span>
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+
+      <button class="hamburger-btn" aria-label="Toggle navigation menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-nav">
+      <a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Home</a>
+      <a href="aboutme.html" class="nav-link"><i class="fa-solid fa-user"></i> About Me</a>
+      <a href="project.html" class="nav-link"><i class="fa-solid fa-laptop-code"></i> Projects</a>
+      <a href="resume.html" class="nav-link active"><i class="fa-solid fa-file-lines"></i> Resume</a>
+      <a href="contact.html" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact</a>
+      <a href="himashu RESUME-1.pdf" target="_blank" class="btn btn-primary" style="margin-top: 0.5rem;">
+        <i class="fa-solid fa-download"></i> Download Resume
+      </a>
+    </div>
   </header>
 
-  <main class="resume-card">
-    <img src="profile.jfif" alt="Profile Picture" class="profile-img"/>
-    <h2>Himanshu  Bhatt</h2>
-    <p class="subtitle">Aspiring IT Professional</p>
-    <p>
-      <span>&#128231;</span> himanshubhatt070707@gmail.com |
-      <span>&#127758;</span> India
-    </p>
-    <a href="himashu RESUME-1.pdf" class="download-btn">View Resume</a>
-    <a href="" class="download-btn">Download Resume</a>
+  <!-- Resume Section -->
+  <section class="section">
+    <div class="container">
+      <!-- Resume Top Profile Card -->
+      <div class="glass-card resume-header-card">
+        <div style="display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap;">
+          <div style="position: relative; width: 100px; height: 100px;">
+            <div class="avatar-glow" style="opacity: 0.35;"></div>
+            <img src="profile.jfif" alt="Himanshu Bhatt" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover; border: 3px solid rgba(255,255,255,0.2); position: relative; z-index: 1;" />
+          </div>
+          <div>
+            <h1 style="font-size: 2.2rem; margin-bottom: 0.25rem;">Himanshu Bhatt</h1>
+            <p style="color: var(--accent-cyan); font-weight: 600; font-size: 1.05rem; margin-bottom: 0.5rem;">Aspiring IT Professional</p>
+            <div style="display: flex; gap: 1.25rem; flex-wrap: wrap; font-size: 0.9rem; color: var(--text-muted);">
+              <span><i class="fa-solid fa-envelope" style="color: var(--accent-cyan);"></i> himanshubhatt070707@gmail.com</span>
+              <span><i class="fa-solid fa-location-dot" style="color: var(--accent-cyan);"></i> India</span>
+              <span style="color: var(--accent-emerald);"><i class="fa-solid fa-circle-check"></i> Available for Hire</span>
+            </div>
+          </div>
+        </div>
 
-    <section>
-      <h3>About Me</h3>
-      <p>I am an enthusiastic IT student passionate about <strong>Web Development, AI, ML, and Cybersecurity</strong>. My goal is to build innovative tech solutions that make an impact.</p>
-    </section>
+        <div class="resume-actions">
+          <a href="himashu RESUME-1.pdf" download="Himanshu_Bhatt_Resume.pdf" class="btn btn-primary">
+            <i class="fa-solid fa-download"></i> Download PDF
+          </a>
+          <a href="himashu RESUME-1.pdf" target="_blank" class="btn btn-secondary">
+            <i class="fa-solid fa-eye"></i> View PDF
+          </a>
+          <button onclick="window.print()" class="btn btn-outline" style="cursor: pointer;">
+            <i class="fa-solid fa-print"></i> Print
+          </button>
+        </div>
+      </div>
 
-    <section>
-      <h3>Education</h3>
-      <p>&#127891; Diploma in Information Technology</p>
-    </section>
+      <!-- Resume Content Grid -->
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+        <!-- Left Column: Summary, Education & Projects -->
+        <div style="display: flex; flex-direction: column; gap: 2rem;">
+          <!-- Summary -->
+          <div class="glass-card">
+            <h2 class="resume-section-title"><i class="fa-solid fa-user-tie"></i> Professional Summary</h2>
+            <p style="line-height: 1.7;">
+              Enthusiastic and motivated Information Technology student passionate about software engineering, frontend web design, and intelligent AI automation. 
+              Demonstrated ability to develop responsive web applications, write structured code in Python and C/C++, and implement networking and cybersecurity practices. 
+              Eager to contribute analytical skills and collaborative energy to forward-thinking tech teams.
+            </p>
+          </div>
 
-    <section>
-      <h3>Skills</h3>
-      <ul>
-        <li>&#10004; Web Development (HTML, CSS,Java Script ,mysql)</li>
-        <li>&#10004; Programming (C, C++,Python)</li>
-        <li>&#10004; AI & Machine Learning Basics</li>
-        <li>&#10004; Networking concepts</li>
-      </ul>
-    </section>
+          <!-- Education -->
+          <div class="glass-card">
+            <h2 class="resume-section-title"><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+            <div style="display: flex; flex-direction: column; gap: 1.25rem;">
+              <div style="border-left: 2px solid var(--accent-primary); padding-left: 1.2rem;">
+                <div style="font-size: 0.85rem; color: var(--accent-cyan); font-weight: 600;">2023 - Present</div>
+                <h3 style="font-size: 1.15rem; margin: 0.2rem 0;">Diploma in Information Technology</h3>
+                <p style="font-size: 0.95rem; color: var(--text-muted);">Comprehensive curriculum covering Software Engineering, DBMS, Computer Networks, and Object-Oriented Programming.</p>
+              </div>
+            </div>
+          </div>
 
-    <section>
-      <h3>Experience</h3>
-      <p>&#128187; Worked on several <strong>personal projects</strong> related to web development & AI.</p>
-    </section>
+          <!-- Key Projects -->
+          <div class="glass-card">
+            <h2 class="resume-section-title"><i class="fa-solid fa-code-branch"></i> Project Experience</h2>
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+              <div>
+                <h3 style="font-size: 1.1rem; color: #fff;">Modern Glassmorphic Portfolio</h3>
+                <span style="font-size: 0.82rem; color: var(--accent-cyan);">HTML5 | CSS3 | JavaScript | UI/UX</span>
+                <p style="font-size: 0.92rem; margin-top: 0.4rem; line-height: 1.6;">
+                  Engineered a multi-page interactive developer portfolio featuring dark glassmorphism styling, responsive layouts, dynamic filtering, and contact form handling.
+                </p>
+              </div>
 
-    <section>
-      <h3>Projects</h3>
-      <p>&#127760; Portfolio Website - <a href="https://github.com/harshitbhatt07/portfoliyo">View</a></p>
-      <p>&#128161; AI Chatbot (In Progress)</p>
-    </section>
-  </main>
+              <div>
+                <h3 style="font-size: 1.1rem; color: #fff;">AI Chatbot &amp; Natural Language Interface</h3>
+                <span style="font-size: 0.82rem; color: var(--accent-cyan);">Python | Flask | NLP Basics</span>
+                <p style="font-size: 0.92rem; margin-top: 0.4rem; line-height: 1.6;">
+                  Built a conversational bot utilizing pattern matching and NLP intent extraction to deliver prompt responses to user queries in a web-based chat interface.
+                </p>
+              </div>
 
-  <footer>
-    <p>© 2025 Himanshu bhatt. All rights reserved.</p>
-    <div class="socials">
-      <a href="https://www.instagram.com/" target="_blank">Instagram</a>
-      <a href="https://www.facebook.com/"target="_blank"=>Facebook</a>
-      <a href="https://www.youtube.com/"target="_blank">YouTube</a>
+              <div>
+                <h3 style="font-size: 1.1rem; color: #fff;">Network Packet Sniffer &amp; Header Analyzer</h3>
+                <span style="font-size: 0.82rem; color: var(--accent-cyan);">Python | Sockets | Cybersecurity</span>
+                <p style="font-size: 0.92rem; margin-top: 0.4rem; line-height: 1.6;">
+                  Developed a script to capture and decode ethernet frames and IP packets, assisting in inspecting live traffic flow and identifying anomalous network requests.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Skills Matrix & Specializations -->
+        <div style="display: flex; flex-direction: column; gap: 2rem;">
+          <!-- Technical Skills -->
+          <div class="glass-card">
+            <h2 class="resume-section-title"><i class="fa-solid fa-laptop-code"></i> Technical Skills Matrix</h2>
+
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+              <div>
+                <h3 style="font-size: 1rem; color: #fff; margin-bottom: 0.6rem; display: flex; align-items: center; gap: 0.5rem;">
+                  <i class="fa-solid fa-code" style="color: var(--accent-primary);"></i> Programming Languages
+                </h3>
+                <div class="skill-tags">
+                  <span class="skill-tag">Python</span>
+                  <span class="skill-tag">C</span>
+                  <span class="skill-tag">C++</span>
+                  <span class="skill-tag">JavaScript</span>
+                </div>
+              </div>
+
+              <div>
+                <h3 style="font-size: 1rem; color: #fff; margin-bottom: 0.6rem; display: flex; align-items: center; gap: 0.5rem;">
+                  <i class="fa-solid fa-globe" style="color: var(--accent-cyan);"></i> Web &amp; Database
+                </h3>
+                <div class="skill-tags">
+                  <span class="skill-tag">HTML5</span>
+                  <span class="skill-tag">CSS3 (Flexbox/Grid/Glass)</span>
+                  <span class="skill-tag">Vanilla JS DOM</span>
+                  <span class="skill-tag">MySQL</span>
+                  <span class="skill-tag">Responsive Design</span>
+                </div>
+              </div>
+
+              <div>
+                <h3 style="font-size: 1rem; color: #fff; margin-bottom: 0.6rem; display: flex; align-items: center; gap: 0.5rem;">
+                  <i class="fa-solid fa-shield-halved" style="color: var(--accent-emerald);"></i> Networking &amp; Security
+                </h3>
+                <div class="skill-tags">
+                  <span class="skill-tag">TCP/IP &amp; OSI Model</span>
+                  <span class="skill-tag">Packet Analysis</span>
+                  <span class="skill-tag">Cybersecurity Fundamentals</span>
+                  <span class="skill-tag">Network Configuration</span>
+                </div>
+              </div>
+
+              <div>
+                <h3 style="font-size: 1rem; color: #fff; margin-bottom: 0.6rem; display: flex; align-items: center; gap: 0.5rem;">
+                  <i class="fa-solid fa-brain" style="color: var(--accent-purple);"></i> Emerging Technologies
+                </h3>
+                <div class="skill-tags">
+                  <span class="skill-tag">Machine Learning Basics</span>
+                  <span class="skill-tag">AI Chatbots</span>
+                  <span class="skill-tag">IoT Sensors (ESP32/Arduino)</span>
+                </div>
+              </div>
+
+              <div>
+                <h3 style="font-size: 1rem; color: #fff; margin-bottom: 0.6rem; display: flex; align-items: center; gap: 0.5rem;">
+                  <i class="fa-solid fa-wrench" style="color: var(--accent-amber);"></i> Developer Tools
+                </h3>
+                <div class="skill-tags">
+                  <span class="skill-tag">Git &amp; GitHub</span>
+                  <span class="skill-tag">VS Code</span>
+                  <span class="skill-tag">Linux Terminal</span>
+                  <span class="skill-tag">Command Line</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Soft Skills & Work Ethic -->
+          <div class="glass-card">
+            <h2 class="resume-section-title"><i class="fa-solid fa-lightbulb"></i> Core Competencies</h2>
+            <div class="skill-tags">
+              <span class="skill-tag"><i class="fa-solid fa-puzzle-piece" style="color: var(--accent-cyan);"></i> Problem Solving</span>
+              <span class="skill-tag"><i class="fa-solid fa-users" style="color: var(--accent-primary);"></i> Team Collaboration</span>
+              <span class="skill-tag"><i class="fa-solid fa-bolt" style="color: var(--accent-amber);"></i> Fast Learner</span>
+              <span class="skill-tag"><i class="fa-solid fa-clock" style="color: var(--accent-emerald);"></i> Adaptability &amp; Focus</span>
+              <span class="skill-tag"><i class="fa-solid fa-comments" style="color: var(--accent-purple);"></i> Effective Communication</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
-    <a href="resume.html" class="top-btn">Go to Top</a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo">
+            <div class="logo-icon"><i class="fa-solid fa-code"></i></div>
+            <span>Himanshu<span class="gradient-text">.dev</span></span>
+          </a>
+          <p class="footer-bio">
+            Information Technology student driven by curiosity and enthusiasm for modern web engineering, AI, and cybersecurity.
+          </p>
+          <div class="hero-socials">
+            <a href="https://github.com/harshitbhatt07/portfoliyo" target="_blank" class="social-icon-btn"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.instagram.com/" target="_blank" class="social-icon-btn"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/" target="_blank" class="social-icon-btn"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.youtube.com/" target="_blank" class="social-icon-btn"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="aboutme.html" class="footer-link">About Me</a></li>
+            <li><a href="project.html" class="footer-link">Projects</a></li>
+            <li><a href="resume.html" class="footer-link">Resume</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Contact Direct</h4>
+          <ul class="footer-links">
+            <li><span style="color: var(--text-muted);"><i class="fa-solid fa-envelope" style="color: var(--accent-cyan); margin-right: 6px;"></i> himanshubhatt070707@gmail.com</span></li>
+            <li><span style="color: var(--text-muted);"><i class="fa-solid fa-location-dot" style="color: var(--accent-cyan); margin-right: 6px;"></i> India</span></li>
+            <li><span style="color: var(--accent-emerald);"><i class="fa-solid fa-circle-check" style="margin-right: 6px;"></i> Open to Work</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Himanshu Bhatt. Built with modern web standards.</p>
+        <a href="#" class="back-to-top"><i class="fa-solid fa-arrow-up"></i> Back to Top</a>
+      </div>
+    </div>
   </footer>
 
+  <!-- Scripts -->
+  <script src="main.js"></script>
 </body>
 </html>

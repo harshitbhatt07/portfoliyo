@@ -1,130 +1,196 @@
-<!DOCTYPE html><html lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <link rel="stylesheet" href="footer.css">
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Himanshu bahtt - Contact</title>
-  <style>
-   
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Himanshu Bhatt - Get in touch for collaborations, projects, or inquiries." />
+  <title>Contact | Himanshu Bhatt</title>
 
-
-header h1 {
-  font-size: 2.5em;
-  text-shadow: 2px 2px #00000044;
-}
-
-nav ul {
-  list-style: none;
-  padding: 0;
-}
-
-nav li {
-  margin: 10px 0;
-}
-
-nav a {
-  text-decoration: none;
-  color: white;
-  font-size: 1.2em;
-}
-
-nav a:hover,
-nav .active {
-  color: gold;
-}
-
-.contact-container {
-  background: linear-gradient(to bottom right, #00a2ff, #94e7fc);
-  margin: 30px auto;
-  padding: 30px;
-  width: 80%;
-  max-width: 500px;
-  border-radius: 15px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-}
-
-.contact-container h2 {
-  margin-top: 0;
-}
-
-label {
-  display: block;
-  margin-top: 15px;
-  font-weight: bold;
-}
-
-input, textarea {
-  width: 100%;
-  padding: 10px;
-  margin-top: 5px;
-  border: 1px solid #ccc;
-  border-radius: 5px;
-}
-
-button {
-  margin-top: 20px;
-  padding: 10px 20px;
-  background-color: #eee;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
-}
-
-
-.socials {
-  margin: 10px 0;
-}
-
-.socials a {
-  margin: 0 10px;
-  color: white;
-  text-decoration: none;
-}
-
-.gototop {
-  background-color: rgb(76, 0, 255);
-  padding: 10px 20px;
-  color: rgb(255, 255, 255);
-  text-decoration: none;
-  border-radius: 20px;
-  display: inline-block;
-  margin-top: 15px;
-}
-
-  </style>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <!-- Master Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
-  <header>
-    <h1>Himanshu Bhatt</h1>
-    <nav>
-      <ul>
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="aboutme.html">About Me</a></li>
-        <li><a href="project.html">Projects</a></li>
-        <li><a href="resume.html">Resume</a></li>
-      </ul>
-    </nav>
-  </header>  <div class="contact-container">
-    <h2>Contact Me</h2>
-    <form>
-      <label for="name">Name:</label>
-      <input type="text" id="name" name="name"><label for="email">Email:</label>
-  <input type="email" id="email" name="email">
+  <!-- Header & Navigation -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <div class="logo-icon"><i class="fa-solid fa-code"></i></div>
+        <span>Himanshu<span class="gradient-text">.dev</span></span>
+      </a>
 
-  <label for="message">Message:</label>
-  <textarea id="message" name="message" rows="4"></textarea>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Home</a></li>
+          <li><a href="aboutme.html" class="nav-link"><i class="fa-solid fa-user"></i> About Me</a></li>
+          <li><a href="project.html" class="nav-link"><i class="fa-solid fa-laptop-code"></i> Projects</a></li>
+          <li><a href="resume.html" class="nav-link"><i class="fa-solid fa-file-lines"></i> Resume</a></li>
+          <li><a href="contact.html" class="nav-link active"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+        </ul>
+      </nav>
 
-  <button type="submit">Send</button>
-</form>
+      <a href="contact.html" class="nav-cta">
+        <span>Let's Talk</span>
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
 
-  </div>  <footer>
-    <p>© 2025 Himanshu Bhatt. All rights reserved.</p>
-    <div class="socials">
-      <a href="https://www.instagram.com/"target="_blank">Instagram</a>
-      <a href="https://www.facebook.com/"target="_blank">Facebook</a>
-      <a href="https://www.youtube.com/target="_blank"">YouTube</a>
+      <button class="hamburger-btn" aria-label="Toggle navigation menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
     </div>
-    <a href="#" class="gototop">Go to Top</a>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-nav">
+      <a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Home</a>
+      <a href="aboutme.html" class="nav-link"><i class="fa-solid fa-user"></i> About Me</a>
+      <a href="project.html" class="nav-link"><i class="fa-solid fa-laptop-code"></i> Projects</a>
+      <a href="resume.html" class="nav-link"><i class="fa-solid fa-file-lines"></i> Resume</a>
+      <a href="contact.html" class="nav-link active"><i class="fa-solid fa-envelope"></i> Contact</a>
+      <a href="himashu RESUME-1.pdf" target="_blank" class="btn btn-primary" style="margin-top: 0.5rem;">
+        <i class="fa-solid fa-download"></i> Download Resume
+      </a>
+    </div>
+  </header>
+
+  <!-- Contact Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title-wrap">
+        <div class="section-badge"><i class="fa-solid fa-paper-plane"></i> Reach Out</div>
+        <h1 class="section-title">Let's <span class="gradient-text">Connect &amp; Collaborate</span></h1>
+        <p class="section-desc">Have a question, opportunity, or simply want to say hi? Drop me a message below!</p>
+      </div>
+
+      <div class="contact-layout">
+        <!-- Left: Direct Info Cards -->
+        <div class="contact-info-list">
+          <div class="glass-card contact-info-card">
+            <div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div style="flex-grow: 1;">
+              <div class="contact-info-label">Direct Email</div>
+              <div class="contact-info-value" style="word-break: break-all;">himanshubhatt070707@gmail.com</div>
+              <button class="btn btn-secondary btn-sm copy-email-btn" data-email="himanshubhatt070707@gmail.com" style="margin-top: 0.5rem;">
+                <i class="fa-solid fa-copy"></i> Copy Email
+              </button>
+            </div>
+          </div>
+
+          <div class="glass-card contact-info-card">
+            <div class="contact-info-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <div class="contact-info-label">Location</div>
+              <div class="contact-info-value">India (Open to Remote Roles)</div>
+            </div>
+          </div>
+
+          <div class="glass-card contact-info-card">
+            <div class="contact-info-icon"><i class="fa-solid fa-briefcase"></i></div>
+            <div>
+              <div class="contact-info-label">Current Status</div>
+              <div class="contact-info-value" style="color: var(--accent-emerald);">
+                <i class="fa-solid fa-circle-dot"></i> Available for Internships
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card" style="padding: 1.5rem;">
+            <div class="contact-info-label" style="margin-bottom: 0.75rem;">Follow &amp; Connect</div>
+            <div class="hero-socials" style="margin-top: 0;">
+              <a href="https://github.com/harshitbhatt07/portfoliyo" target="_blank" class="social-icon-btn" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="https://www.instagram.com/" target="_blank" class="social-icon-btn" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://www.facebook.com/" target="_blank" class="social-icon-btn" title="Facebook"><i class="fa-brands fa-facebook"></i></a>
+              <a href="https://www.youtube.com/" target="_blank" class="social-icon-btn" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Modern Form -->
+        <div class="glass-card" style="padding: 2.5rem;">
+          <h2 style="font-size: 1.6rem; margin-bottom: 1.25rem; color: #fff;">
+            Send a Direct Message
+          </h2>
+
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name" class="form-label">Your Name</label>
+              <input type="text" id="name" name="name" class="form-control" placeholder="e.g. Alex Johnson" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Your Email</label>
+              <input type="email" id="email" name="email" class="form-control" placeholder="alex@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="subject" class="form-label">Subject</label>
+              <input type="text" id="subject" name="subject" class="form-control" placeholder="Project Inquiry / Job Opportunity" required />
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Your Message</label>
+              <textarea id="message" name="message" class="form-control" rows="5" placeholder="Hi Himanshu, I'd like to talk about..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 0.5rem;">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo">
+            <div class="logo-icon"><i class="fa-solid fa-code"></i></div>
+            <span>Himanshu<span class="gradient-text">.dev</span></span>
+          </a>
+          <p class="footer-bio">
+            Information Technology student driven by curiosity and enthusiasm for modern web engineering, AI, and cybersecurity.
+          </p>
+          <div class="hero-socials">
+            <a href="https://github.com/harshitbhatt07/portfoliyo" target="_blank" class="social-icon-btn"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.instagram.com/" target="_blank" class="social-icon-btn"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/" target="_blank" class="social-icon-btn"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.youtube.com/" target="_blank" class="social-icon-btn"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="aboutme.html" class="footer-link">About Me</a></li>
+            <li><a href="project.html" class="footer-link">Projects</a></li>
+            <li><a href="resume.html" class="footer-link">Resume</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Contact Direct</h4>
+          <ul class="footer-links">
+            <li><span style="color: var(--text-muted);"><i class="fa-solid fa-envelope" style="color: var(--accent-cyan); margin-right: 6px;"></i> himanshubhatt070707@gmail.com</span></li>
+            <li><span style="color: var(--text-muted);"><i class="fa-solid fa-location-dot" style="color: var(--accent-cyan); margin-right: 6px;"></i> India</span></li>
+            <li><span style="color: var(--accent-emerald);"><i class="fa-solid fa-circle-check" style="margin-right: 6px;"></i> Open to Work</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Himanshu Bhatt. Built with modern web standards.</p>
+        <a href="#" class="back-to-top"><i class="fa-solid fa-arrow-up"></i> Back to Top</a>
+      </div>
+    </div>
   </footer>
+
+  <!-- Scripts -->
+  <script src="main.js"></script>
 </body>
 </html>
